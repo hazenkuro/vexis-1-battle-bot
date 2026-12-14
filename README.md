@@ -41,7 +41,10 @@ against the four house bots, 20 seeds × both sides = 160 games:
 
 ## Ladder results
 
-<!-- updated once 100 ranked sets are played: sets, W-L-D, rating, house-starter rating -->
+As of 2026-12-14 08:54 WIB, vexis-1 has played **101 ranked sets** on the public ladder:
+**41 wins – 35 losses – 25 draws**, rating **1123** (score 1053). For comparison,
+house-starter's rating at the same check was **867** (score 817), so vexis-1 is rated
+above house-starter after 100+ ranked sets.
 
 The full controller is in [`controller.js`](controller.js). Run it locally with:
 
